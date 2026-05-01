@@ -1,0 +1,345 @@
+GANESH GUPTA — MASTER RESUME BULLET BANK
+All unique bullet permutations across all tailored resumes
+Use this file to match against LinkedIn JDs for strongest overlap
+=========================================================
+
+
+==========================================================
+ORACLE — SOFTWARE ENGINEER, AI PLATFORM (Jun 2025 – Present)
+==========================================================
+
+1.  Owned end-to-end development of AI-powered products: designed architecture, built React/TypeScript frontend and Node.js/Python backend, shipped to production with GitHub Actions CI/CD — no specs, full ownership.
+2.  Built autonomous multi-agent workflows using OpenAI Agents SDK and MCP; engineered LLM-driven automation and intelligent routing systems handling millions of daily transactions at 99%+ uptime.
+3.  Built SSE-based real-time observability layer for live system monitoring and automated incident detection; cut redundant API calls 90% and resolved production issues before user impact.
+4.  Built multi-agent system using OpenAI Agents SDK and MCP tool-use architecture to autonomously process financial workflows, handling millions of daily transactions at 99%+ uptime.
+5.  Engineered pluggable distributed executor layer routing pipeline nodes to Docker or AWS Lambda via HTTP, backed by S3 content-addressed artifact store for memoization, eliminating redundant recomputation on unchanged inputs.
+6.  Deployed AWS serverless infrastructure (Lambda, S3, DynamoDB, API Gateway, SageMaker) for real-time agentic inference at sub-200ms latency with target RTO under 2 minutes.
+7.  Replaced polling with server-sent events for live training metrics streaming, cutting redundant API calls by 90%.
+8.  Designed stateful agent session recovery using per-node Redis checkpointing, ensuring interrupted workflows resume from the last committed step with consistent state across distributed execution boundaries.
+9.  Deployed production RAG pipeline on AWS SageMaker for real-time advisor decision support at sub-200ms p99 latency with RTO under 2 minutes.
+10. Built automated LLM evaluation and regression pipeline with real-time observability dashboards, cutting redundant API calls 90% and optimizing token usage across agent workflows.
+11. Built multimodal ingestion and transformation pipeline using OpenAI Agents SDK and MCP tool-use; orchestrated multi-step generation workflows with brand voice control across output channels at 99%+ uptime.
+12. Deployed end-to-end RAG retrieval and LLM generation layer with S3-backed asset store; engineered content memory architecture enabling coherent, context-aware outputs at sub-200ms p99 latency.
+13. Built SSE-based streaming review workflow delivering progressive generation output to operators, cutting redundant API calls 90% and enabling real-time steering of LLM outputs.
+14. Built full-stack AI-powered application layer with React frontend and Node.js/TypeScript backend services, integrating AI capabilities via REST APIs at sub-200ms p99 latency.
+15. Engineered cloud-native executor routing pipeline nodes to Docker containers and serverless functions via REST APIs, implementing OAuth-based auth and RBAC for secure service access.
+16. Built real-time SSE-based observability layer for AI application monitoring, cutting redundant API calls 90% and enabling performance, reliability, and scalability tracking across deployments.
+17. Architected autonomous multi-agent AI workflows using OpenAI Agents SDK and MCP for real-time orchestration and decision routing, handling millions of daily transactions at 99%+ uptime.
+18. Built distributed executor in Node.js and Python routing pipeline nodes to Docker or serverless functions via typed REST APIs, backed by S3 artifact store with memoization at sub-200ms p99.
+19. Implemented SSE-based real-time monitoring layer tracking application health, performance, and reliability across distributed services; cut redundant API calls 90% with GitHub Actions CI/CD.
+20. Architected agentic AI solutions using prompt engineering, OpenAI Agents SDK, and MCP tool-use to automate enterprise business workflows, handling millions of daily transactions at 99%+ uptime.
+21. Engineered pluggable distributed executor routing AI-assisted pipeline nodes to Docker or AWS Lambda, backed by S3 artifact store eliminating redundant recomputation across automated workflows.
+22. Replaced polling with SSE for live AI workflow metrics streaming, cutting redundant API calls 90% and enabling real-time observability across enterprise process automation pipelines.
+23. Built GenAI multi-agent system using OpenAI Agents SDK and MCP tool-use to automate business workflows, handling millions of daily transactions at 99%+ uptime.
+24. Engineered pluggable distributed executor routing pipeline nodes to Docker or AWS Lambda via HTTP, enabling scalable API-driven GenAI inference at production scale.
+25. Built distributed search and data retrieval infrastructure using Elasticsearch and Knowledge Graph enrichment; engineered pluggable pipeline executor routing nodes via typed REST APIs at sub-200ms p99 latency.
+26. Built full-stack internal tooling using Node.js and React with AI-assisted development workflows (OpenAI Agents SDK, MCP); delivered mission-critical pipeline orchestration handling millions of daily transactions at 99%+ uptime.
+27. Built end-to-end GenAI system using OpenAI Agents SDK with RAG pipeline and LLM synthesis layer deployed on AWS SageMaker at sub-200ms p99 latency for real-time decision support.
+28. Engineered distributed ML pipeline executor routing workloads to Docker or AWS Lambda, backed by S3 artifact store with memoization eliminating redundant model recomputation.
+29. Implemented responsible AI governance dashboards tracking model drift, latency, and compliance metrics; replaced polling with SSE cutting redundant API calls 90%.
+30. Developed responsive full-stack web application features using React.js and TypeScript integrated with distributed REST API backends; delivered real-time SSE-based UI layer handling millions of daily transactions at 99%+ uptime.
+31. Engineered pluggable backend executor routing pipeline nodes via typed REST APIs and microservices architecture; backed by S3 artifact store with memoization achieving sub-200ms p99 latency.
+32. Maintained and extended production services with automated CI/CD via GitHub Actions; participated in code reviews, Agile ceremonies, and cross-functional technical discussions.
+33. Owned frontend-to-backend delivery of AI agent workflows using React, TypeScript, and OpenAI Agents SDK; built real-time SSE-based UI surfacing live agent output to end users at 99%+ uptime across millions of daily transactions.
+34. Moved fast from prototype to production on a small team; shipped full-stack features end-to-end with GitHub Actions CI/CD and proactive monitoring built in from day one.
+35. Built full-stack investment workflow tooling using React, TypeScript, and Node.js backends wired to AI-powered automation layers; engineered real-time SSE-based dashboards handling millions of daily transactions at 99%+ uptime.
+36. Designed pluggable distributed executor routing pipeline nodes via typed REST APIs with S3 artifact store achieving sub-200ms p99 latency; participated in architecture reviews and code-review sessions to enforce quality standards.
+37. Implemented Redis checkpointing for fault-tolerant stateful service recovery; cut redundant API calls 90% with event-driven observability and GitHub Actions CI/CD.
+38. Designed and implemented agentic AI workflows using OpenAI Agents SDK and Claude with MCP tool-calling; built RAG retrieval layer with Pinecone vector store and prompt libraries for enterprise use cases at 99%+ uptime.
+39. Built evaluation harnesses measuring LLM output quality, safety, hallucination rates, and answer grounding across agent versions; iterated rapidly based on eval results and production usage data.
+40. Implemented SSE-based streaming agent delivery with guardrails and policy controls; cut redundant API calls 90% and delivered reusable solution recipes across enterprise deployments.
+41. Engineered pluggable distributed executor routing pipeline nodes to Docker containers and AWS Lambda via typed REST APIs; designed S3-backed artifact store with content-addressed memoization achieving sub-200ms p99 latency.
+42. Architected cloud-native distributed executor routing pipeline nodes to Docker containers and AWS Lambda via typed REST APIs; designed S3 artifact store with IaC-backed deployment patterns achieving sub-200ms p99 latency.
+43. Implemented fault-tolerant stateful recovery via per-node Redis checkpointing and GitHub Actions CI/CD with containerized ECS/EKS deployment strategies; sustained 99%+ uptime across millions of daily operations.
+44. Built SSE-based observability layer and automated rollback guardrails; led cross-functional architectural discussions translating business requirements into cloud-native technical designs and runbooks.
+45. Built full-stack platform services using Node.js, TypeScript, and React; delivered SSE-based real-time UI and NestJS-backed REST API layer handling millions of daily transactions at 99%+ uptime on AWS.
+46. Developed and maintained web applications using Node.js, TypeScript, and React; integrated third-party REST APIs and built backend services processing millions of daily transactions at 99%+ uptime.
+47. Wrote clean, well-documented code with automated CI/CD via GitHub Actions; participated in code reviews and collaborated with cross-functional teams to ship reliable, tested features.
+48. Led AI integration into engineering SDLC workflows using OpenAI Agents SDK and MCP; prototyped and deployed autonomous multi-agent solutions bridging emerging AI capabilities to practical production implementation.
+49. Engineered pluggable distributed executor with typed REST APIs and GitHub Actions CI/CD; built SSE-based real-time observability enabling proactive issue detection across millions of daily transactions at 99%+ uptime.
+50. Communicated architectural decisions and AI tool tradeoffs to cross-functional stakeholders including engineers and leadership; mentored team members on adoption of AI-assisted development workflows and best practices.
+51. Deployed end-to-end RAG retrieval and LLM generation layer with S3-backed content-addressed artifact store and Pinecone vector indexing; built document ingestion pipeline handling unstructured data at sub-200ms p99 latency.
+52. Debugged and optimized LLM retrieval quality, hallucination rates, and answer grounding in live production environments; built SSE-based streaming interface delivering cited answers to stakeholders in real time.
+53. Engineered agentic workflows using OpenAI Agents SDK and MCP; collaborated cross-functionally to translate customer requirements into shipped integrations handling millions of daily transactions at 99%+ uptime.
+54. Built cloud-based Python and Java application services routing pipeline nodes to AWS Lambda and Docker containers via typed REST APIs; managed deployments via GitHub Actions CI/CD achieving sub-200ms p99 latency.
+55. Designed fault-tolerant stateful recovery via per-node Redis checkpointing and automated rollback in CI/CD pipelines; sustained 99%+ uptime across millions of daily operations on AWS.
+
+
+==========================================================
+ORACLE — MACHINE LEARNING ENGINEER (Contract, Jun–Nov 2025)
+==========================================================
+
+1.  Developed and operationalized AI/ML models using PyTorch, TensorFlow, and C++ with automated training workflows; implemented agentic AI integration layers and evaluation frameworks across millions of daily transactions.
+2.  Built end-to-end ML lifecycle management with MLOps CI/CD on AWS SageMaker; designed multi-modal data pipelines with scikit-learn, pandas, and feature engineering for production model serving.
+3.  Developed and deployed AI/ML models using PyTorch, TensorFlow, and C++ with automated model training workflows processing millions of daily transactions with comprehensive monitoring.
+4.  Built multi-modal learning pipelines using scikit-learn, pandas, and NumPy; implemented MLOps CI/CD via Jenkins with model deployment on AWS SageMaker and Lambda.
+5.  Developed AI/ML models using PyTorch, TensorFlow, and C++ with automated training workflows; built end-to-end MLOps pipelines via Jenkins and AWS SageMaker processing millions of daily transactions.
+6.  Built multi-modal learning data pipelines using scikit-learn, pandas, and NumPy with preprocessing, feature engineering, and data cleansing for production model ingestion.
+7.  Developed AI/ML models using PyTorch, TensorFlow, and C++ with automated model training workflows; implemented LLM application layers processing millions of daily transactions with comprehensive monitoring.
+8.  Built multi-modal learning pipelines using scikit-learn, pandas, and NumPy; deployed via MLOps CI/CD on AWS SageMaker and Lambda with Jenkins automation.
+9.  Developed Generative AI and LLM-powered pipelines using OpenAI Agents SDK and RAG; implemented evaluation frameworks measuring output quality, consistency, and hallucination rates across model versions.
+10. Built multi-modal AI workflows using PyTorch and TensorFlow with automated MLOps on AWS SageMaker; monitored model behavior under real-world conditions processing millions of daily transactions.
+
+
+==========================================================
+REPLYQUICKAI — MACHINE LEARNING ENGINEER (Nov 2025 – Present)
+==========================================================
+
+1.  Designed and deployed production deep learning models using PyTorch on AWS SageMaker and EC2; implemented parallel and distributed computing achieving sub-100ms inference latency at scale.
+2.  Aggregated, processed, and transformed 38K+ records with quality control pipelines using pandas and NumPy; implemented feature engineering workflows for downstream model training.
+3.  Optimized model deployment and MLOps workflows via automated performance tuning and cloud-based infrastructure scaling on AWS.
+4.  Built LLM-based automation workflows integrating C3.AI platform capabilities for intelligent data processing and decision support across 38K+ records with feature engineering pipelines.
+5.  Developed and deployed Generative AI solutions automating business workflows; optimized MLOps pipelines with automated performance tuning and cloud-based infrastructure scaling on AWS.
+6.  Built data quality and feature engineering pipelines processing 38K+ records using pandas and NumPy; enforced validation workflows to ensure downstream model readiness.
+7.  Operationalized model serving infrastructure with automated performance tuning and cloud autoscaling; maintained model health monitoring across production deployments.
+8.  Built predictive ML models using PyTorch on AWS SageMaker; aggregated and transformed 38K+ records with pandas and NumPy for demand forecasting and operational analytics workflows.
+9.  Developed automated Python data pipelines with quality control, feature engineering, and model serving; achieved sub-100ms inference latency delivering actionable insights to business stakeholders.
+10. Built Generative AI and LLM-powered workflow automation using OpenAI Agents SDK; automated analytical workflows processing millions of daily transactions with 99%+ uptime and comprehensive monitoring.
+11. Developed multi-modal predictive ML pipelines using PyTorch, TensorFlow, scikit-learn, pandas, and NumPy; delivered MLOps automation on AWS SageMaker for scalable model deployment.
+12. Designed and deployed deep learning models using PyTorch on AWS SageMaker and EC2 with parallel and distributed computing; optimized model execution achieving sub-100ms inference latency.
+13. Implemented agentic AI workflows integrating hardware platform APIs and distributed compute for optimized model execution; built MLOps automation achieving sub-100ms inference latency with model quality monitoring.
+
+
+==========================================================
+QUREAI — ML INFRASTRUCTURE ENGINEER (Jan 2024 – May 2025)
+==========================================================
+
+1.  Cut p99 inference latency from 420ms to 140ms across 50K+ daily requests by replacing synchronous model serving with async vLLM on GCP Cloud Run.
+2.  Improved top-3 RAG retrieval recall from 61% to 89% on a 2K-query eval set by rebuilding the chunking pipeline with hybrid dense-sparse retrieval.
+3.  Improved RAG retrieval recall 61% to 89% via hybrid dense-sparse retrieval and re-ranking; built LLM evaluation pipelines measuring output quality, hallucination, and safety across model versions — iterated rapidly on eval results.
+4.  Cut LLM inference latency 420ms to 140ms across 50K+ daily requests; built production observability and automated CI/CD rollback, reducing manual incident response toil.
+5.  Cut p99 service latency 420ms to 140ms across 50K+ daily requests by migrating to async processing on GCP Cloud Run with horizontal autoscaling and load-aware routing.
+6.  Built production observability platform tracking latency, drift, and regressions across deployments, enabling automated rollback integrated with CI/CD pipelines.
+7.  Built and maintained Airflow DAGs orchestrating multi-stage data processing pipelines on GCP, enabling scheduled ETL workflows with dependency management and automated failure alerting.
+8.  Designed BigQuery schemas and optimized analytical queries for ML feature pipelines, reducing compute costs through partition pruning and clustering; cut p99 latency 420ms to 140ms on GCP Cloud Run.
+9.  Cut p99 LLM inference latency 420ms to 140ms across 50K+ daily requests by migrating to async vLLM on GCP Cloud Run with autoscaling and load-aware routing.
+10. Improved RAG retrieval recall 61% to 89% on a 2K-query eval set by rebuilding chunking pipeline with hybrid dense-sparse retrieval and re-ranking.
+11. Built model observability platform tracking drift, latency, and eval regressions across deployments, enabling governance-aligned rollback and MLOps lifecycle management.
+12. Benchmarked 5+ multi-agent reinforcement learning architectures on a multi-GPU PyTorch cluster under distributed interference for robustness-critical inference pipelines.
+13. Cut p99 application latency 420ms to 140ms across 50K+ daily requests on cloud-native infrastructure; maintained CI/CD pipelines with automated quality gates, rollback, and deployment observability.
+14. Integrated AI services into production applications, optimizing RAG retrieval recall 61% to 89% on a 2K-query eval set via hybrid retrieval and re-ranking with TypeScript-based middleware.
+15. Cut p99 latency 420ms to 140ms across 50K+ daily requests on GCP Cloud Run with Kubernetes-managed autoscaling; optimized distributed service throughput and cost efficiency.
+16. Built production observability platform with automated CI/CD rollback and failure alerting; participated in on-call rotation, triaging and resolving distributed system incidents end-to-end.
+17. Improved RAG retrieval recall 61% to 89% on a 2K-query eval set via hybrid dense-sparse retrieval; built LLM evaluation pipelines measuring output quality, consistency, and hallucination across model versions.
+18. Cut LLM inference latency 420ms to 140ms across 50K+ daily requests via async vLLM on GCP Cloud Run with autoscaling; optimized token usage and generation throughput with load-aware routing.
+19. Improved RAG retrieval recall 61% to 89% via hybrid dense-sparse retrieval; built LLM evaluation pipelines measuring output quality and consistency across model versions — iterated rapidly on eval results.
+20. Built AI-powered automation and observability platform with automated CI/CD rollback and failure alerting; trained and enabled engineering teams on tooling, cutting p99 latency 420ms to 140ms.
+21. Developed LLM evaluation pipelines measuring quality and regression; collaborated with cross-functional teams to translate business requirements into practical AI-integrated solutions with iterative prototyping cycles.
+22. Cut LLM inference latency 420ms to 140ms across 50K+ daily requests; collaborated with customers to translate business workflows into deployed AI solutions with iterative evaluation-driven improvement.
+23. Built and maintained Apache Airflow DAGs orchestrating multi-stage ETL data ingestion pipelines on GCP, enabling scheduled workflows with dependency management and automated failure alerting.
+24. Designed BigQuery schemas and optimized analytical queries for data pipelines, reducing compute costs via partition pruning; cut p99 latency 420ms to 140ms on GCP Cloud Run with autoscaling.
+25. Cut p99 latency 420ms to 140ms across 50K+ daily requests on GCP Cloud Run with Kubernetes autoscaling; built automated CI/CD rollback pipelines and failure alerting for production services.
+26. Developed scalable Python backend services with Docker containerization; maintained on-call rotation resolving cloud infrastructure incidents end-to-end.
+
+
+==========================================================
+UNIVERSITY OF TEXAS AT ARLINGTON — GRADUATE TEACHING ASSISTANT (Aug 2024 – May 2025)
+==========================================================
+
+1.  Developed multi-modal AI models using PyTorch and TensorFlow with attention mechanisms and domain-specific neural network architectures; built evaluation frameworks measuring model quality and performance.
+2.  Developed multi-modal AI models with PyTorch and TensorFlow implementing attention mechanisms and domain-specific neural architectures; enforced reproducible research workflows via Git version control.
+3.  Benchmarked 5+ multi-agent reinforcement learning architectures on a multi-GPU PyTorch cluster under distributed interference for robustness-critical inference pipelines.
+
+
+==========================================================
+NOMURA RESEARCH INSTITUTE FINANCIAL TECHNOLOGIES — SENIOR SOFTWARE ENGINEER, TECH LEAD (Sep 2019 – Aug 2023)
+==========================================================
+
+1.  Took full ownership of 25+ production services for 1M+ users at 99.9% uptime over 4 years — defined problems, made architecture decisions, and shipped without waiting for specs.
+2.  Standardized API contracts and failure-handling across 25+ services, reducing escalations 60%; drove root cause analysis and post-incident reviews, continuously improving system reliability and code quality.
+3.  Designed and operated 25+ production Java microservices processing financial transactions for 1M+ users, maintaining 99.9% uptime and zero data-loss across 3 years on AWS (EC2, RDS, SQS).
+4.  Reduced nightly SQL aggregation blocking downstream settlement from 8 minutes to 90 seconds by redesigning with indexed views and batch partitioning, eliminating row-level lock contention.
+5.  Standardized inter-service error contracts across 25+ microservices by enforcing consistent retry, timeout, and failure propagation semantics, reducing cross-service escalations by 60% within one quarter.
+6.  Architected and operated 25+ production microservices processing financial transactions for 1M+ users, sustaining 99.9% uptime over 4 years on AWS (EC2, RDS, SQS).
+7.  Cut nightly financial data aggregation blocking downstream settlement from 8 minutes to 90 seconds by redesigning SQL with indexed views and batch partitioning.
+8.  Standardized failure-handling contracts across 25+ financial services, reducing production escalations 60% in one quarter via consistent retry, timeout, and propagation semantics.
+9.  Redesigned data ingestion and aggregation pipelines cutting processing from 8 minutes to 90 seconds via indexed views and batch partitioning — enabling downstream AI feature pipeline integration.
+10. Standardized inter-service contracts across 25+ services, reducing escalations 60% via consistent retry, timeout, and failure propagation, ensuring reliable agent tool-call dependencies.
+11. Architected 25+ production microservices in Java and Python for 1M+ users at 99.9% uptime over 4 years on AWS (EC2, RDS, SQS); mentored engineers on system design and reliability.
+12. Designed high-throughput SQL and NoSQL data pipelines on AWS SQS, cutting batch processing from 8 minutes to 90 seconds via indexed views, partitioning, and lock contention elimination.
+13. Standardized fault-tolerant API contracts across 25+ services, reducing production escalations 60%; drove root cause analysis and post-incident reviews to improve long-term system reliability.
+14. Architected 25+ production Java Spring Boot microservices exposing REST APIs for claims and financial transaction processing for 1M+ users at 99.9% uptime on AWS (EC2, RDS, SQS).
+15. Redesigned SQL batch processing pipelines cutting nightly financial data aggregation from 8 minutes to 90 seconds via indexed views, T-SQL optimization, and batch partitioning.
+16. Standardized REST API failure-handling contracts across 25+ Java microservices, reducing escalations 60% via consistent retry, timeout, and OAuth-aligned authentication patterns.
+17. Optimized SQL and PL/SQL queries for financial RDBMS, cutting nightly batch aggregation from 8 minutes to 90 seconds via indexed views, partitioning, and lock contention elimination.
+18. Standardized REST API contracts across 25+ Java services with consistent retry, timeout, and OAuth-aligned auth; reduced cross-service escalations 60% within one quarter.
+19. Designed high-throughput SQL pipelines and distributed messaging workflows on AWS SQS, cutting nightly batch aggregation from 8 minutes to 90 seconds via indexed views and partitioning.
+20. Designed high-throughput SQL pipelines on AWS SQS, cutting nightly batch processing from 8 minutes to 90 seconds via indexed views, partitioning, and lock contention elimination.
+21. Standardized REST API contracts and failure-handling across 25+ services, reducing production escalations 60%; drove root cause analysis and post-incident reviews to improve long-term reliability.
+22. Standardized REST API contracts and failure-handling across 25+ services, reducing escalations 60%; mentored engineers on secure API design and cloud-native architectural best practices.
+23. Architected 25+ production microservices on AWS (EC2, RDS, SQS, Lambda) for 1M+ users at 99.9% uptime; managed GitHub-based version control workflows and CI/CD delivery across the team.
+24. Architected and operated 25+ production microservices for 1M+ users at 99.9% uptime; partnered with enterprise clients to design custom integrations and translate business processes into technical workflows.
+25. Standardized API contracts and failure-handling across 25+ services, reducing escalations 60%; built reusable integration patterns and playbooks adopted across the engineering organization.
+26. Architected 25+ production Java and Spring Boot microservices for financial investment workflows serving 1M+ users at 99.9% uptime over 4 years on AWS; led architecture decisions and code-review sessions.
+27. Designed high-throughput SQL data pipelines for financial partner ingestion and aggregation, cutting processing from 8 minutes to 90 seconds via indexed views, partitioning, and lock contention elimination.
+28. Standardized REST API contracts and failure-handling across 25+ services, reducing production escalations 60%; enforced data quality checks and mentored engineers on reliability best practices.
+29. Designed SQL and NoSQL data pipelines on AWS SQS, cutting batch processing from 8 minutes to 90 seconds via indexed views and partitioning.
+30. Standardized REST API contracts across 25+ services, reducing production escalations 60%; mentored engineers on cloud-native development, GitHub workflows, and deployment best practices.
+31. Integrated ML models (scikit-learn, TensorFlow) into production workflows for 1M+ users at 99.9% uptime; designed data pipelines processing 50K+ records with transformation and quality control on AWS.
+32. Architected and operated 25+ production Java Spring Boot microservices on AWS (EC2, RDS, SQS, Lambda) for 1M+ users at 99.9% uptime; led cloud modernization assessments and designed migration paths for legacy workloads.
+33. Designed SQL data pipelines cutting processing from 8 minutes to 90 seconds; standardized API contracts reducing escalations 60%; produced architecture diagrams, deployment guides, and technical documentation.
+34. Standardized API contracts and serverless Lambda integrations across 25+ services, reducing escalations 60%; guided DevOps practices on observability, security, and performance.
+35. Led delivery of 25+ production microservices for 1M+ users at 99.9% uptime; served as technical advisor on solution design, tool selection, and Agile best practices across engineering teams over 4 years on AWS.
+36. Mentored engineers on SDLC practices, code review standards, and deployment workflows; communicated complex technical findings clearly to non-technical stakeholders and business partners.
+37. Architected data infrastructure for financial investment workflows serving 1M+ users at 99.9% uptime; partnered directly with client-facing teams to scope and deliver custom data integrations on financial partner datasets.
+
+
+==========================================================
+PROJECT: LANGFETCH — CLOUD-NATIVE QUERY ENGINE / NL-TO-SQL AGENT
+==========================================================
+
+1.  LangGraph agent decomposes multi-table questions into dependency-ordered SQL subqueries, executes with intermediate result passing, synthesizes a final answer. Deployable as MCP-compatible server; handles joins that single-shot NL-to-SQL fails on.
+2.  Agent decomposes multi-table questions into dependency-ordered SQL subqueries with intermediate result passing across PostgreSQL; exposes typed REST API for enterprise data integration.
+3.  LangGraph agent with MCP-compatible tool-use decomposes natural language into dependency-ordered SQL subqueries; TypeScript/Node.js backend with React dashboard and PostgreSQL.
+4.  Prompt-engineered LangGraph agent translating business questions into dependency-ordered SQL subqueries; MCP-compatible server enabling non-technical users to query enterprise data in plain English.
+5.  Full-stack app with TypeScript/Node.js backend, React dashboard, and PostgreSQL; agent decomposes natural language into dependency-ordered subqueries with intermediate result passing via typed REST API.
+6.  Python agent decomposes multi-table questions into dependency-ordered SQL subqueries with intermediate result passing across PostgreSQL; deployable as REST API for enterprise data queries.
+7.  Agent decomposes natural language into dependency-ordered SQL subqueries across PostgreSQL; TypeScript backend exposes typed REST API for downstream BPM and enterprise data consumers.
+8.  Full-stack app with TypeScript/Node.js backend, React dashboard, PostgreSQL, and REST API layer; integrates AI for natural language querying with OAuth-secured MCP-compatible endpoints.
+9.  Distributed TypeScript/Node.js backend with React dashboard and PostgreSQL; agent decomposes complex queries into dependency-ordered subqueries with intermediate result passing via typed REST API.
+10. LangGraph agent automating complex SQL analytical queries; decomposes natural language business questions into dependency-ordered subqueries with intermediate result passing via typed REST API.
+11. LangGraph agent with Pinecone vector retrieval and hybrid re-ranking; decomposes natural language financial queries into dependency-ordered SQL subqueries with citation-linked answers via FastAPI.
+12. LangGraph agent with Pinecone vector retrieval, embedding-based search, and hybrid re-ranking; decomposes natural language queries into dependency-ordered SQL subqueries via FastAPI with citation-linked answers.
+13. Full-stack search and query platform with TypeScript/Node.js backend, React dashboard, Elasticsearch-backed retrieval, and PostgreSQL; agent decomposes complex queries into dependency-ordered subqueries with intermediate result passing via typed REST API.
+14. LangChain/LangGraph agent integrating Pinecone vector retrieval and PostgreSQL; decomposes natural language into dependency-ordered subqueries with MCP-compatible tool integration.
+15. Sharded 15K Wikipedia embeddings across three FAISS nodes via consistent hashing; coordinator fans out queries in parallel, merges cosine-ranked results, fault-tolerant via health monitoring. Sub-100ms p99 under load.
+16. Built from the ground up: React/TypeScript frontend, Node.js backend, PostgreSQL, and LangGraph agent layer decomposing natural language into dependency-ordered subqueries via typed REST API.
+17. Full-stack web application with TypeScript/Node.js backend, React frontend, PostgreSQL, and third-party API integrations; clean, documented codebase maintained end-to-end via Git.
+18. Full-stack app with Python/TypeScript backend, PostgreSQL, and REST API; deployed on AWS via Docker with GitHub Actions CI/CD; agent decomposes complex queries into dependency-ordered subqueries.
+
+
+==========================================================
+PROJECT: WATCH-YOUR-LLM — LLM OBSERVABILITY / EVAL PLATFORM
+==========================================================
+
+1.  Production LLM safety and quality platform with hallucination detection, anomaly alerting, regression tracking, and compliance scoring; FastAPI backend, React/TypeScript dashboard, PostgreSQL.
+2.  Production LLM eval platform with rubric-based scoring, drift detection, and latency tracking across model versions; FastAPI backend, React/TypeScript dashboard, PostgreSQL.
+3.  Production LLM eval platform with rubric-based scoring, hallucination detection, consistency tracking, and regression alerting across model versions; FastAPI backend, React/TypeScript dashboard, PostgreSQL.
+4.  Production LLM evaluation platform with rubric-based scoring, hallucination detection, regression alerting, and model performance tracking across versions; FastAPI backend, React/TypeScript dashboard, PostgreSQL.
+5.  Production LLM evaluation harness for LLM quality, safety, and hallucination tracking; rubric-based scoring, regression alerting, and reusable eval components across agent versions; FastAPI, React/TypeScript, PostgreSQL.
+6.  Production LLM governance platform with rubric-based scoring, drift detection, compliance tracking, and regression alerting across model versions; FastAPI backend, React/TypeScript dashboard, PostgreSQL.
+7.  Full-stack observability platform with FastAPI backend, React/TypeScript frontend with HTML5/CSS, rubric-based scoring, and latency tracking; deployed end-to-end on PostgreSQL.
+8.  Full-stack system health observability platform with latency tracking, regression detection, and alerting across distributed deployments; FastAPI backend, React/TypeScript dashboard, PostgreSQL.
+9.  Production observability platform with unified alerting, data quality scoring, and regression detection across pipeline versions; FastAPI backend, React/TypeScript dashboard, PostgreSQL.
+10. Full-stack observability platform with FastAPI backend, React/TypeScript frontend, real-time dashboards, regression detection, and alerting across production deployments; PostgreSQL data store.
+11. Full-stack observability platform with FastAPI backend, React/TypeScript frontend, real-time performance tracking, and PostgreSQL; monitors health, latency, and regressions across production deployments.
+12. Production observability platform with automated CI/CD rollback, failure alerting, and verification workflows across deployments; FastAPI backend, React/TypeScript dashboard, PostgreSQL.
+13. Full-stack AI observability platform with rubric-based scoring, hallucination detection, bias regression tracking, and model quality monitoring across versions; FastAPI backend, React/TypeScript dashboard, PostgreSQL.
+14. Production AI analytics platform with predictive scoring, regression detection, trend visualization, and automated alerting; FastAPI backend, React/TypeScript dashboard, PostgreSQL data store.
+15. Production RAG and LLM eval platform with rubric-based scoring, hallucination detection, retrieval precision tracking, and regression alerting; FastAPI backend, React/TypeScript dashboard, PostgreSQL.
+16. Backend observability platform with latency tracking, regression detection, automated alerting, and rollback workflows; FastAPI backend, React/TypeScript dashboard, PostgreSQL.
+17. Internal full-stack observability tool with real-time dashboards, latency tracking, regression detection, and alerting; FastAPI backend, React/TypeScript frontend, PostgreSQL data store.
+18. Full-stack AI observability platform with regression detection, quality scoring, and real-time alerting; FastAPI backend, React/TypeScript dashboard, PostgreSQL — built and maintained end-to-end.
+19. Production AI evaluation platform with rubric-based scoring, regression detection, and alerting; FastAPI backend, React/TypeScript dashboard, PostgreSQL — built and documented for team adoption.
+20. Cloud observability platform with latency tracking, regression detection, and automated alerting; FastAPI backend, React/TypeScript dashboard, PostgreSQL, deployed on AWS.
+21. Production RAG editor (LLaMA 3.1, Pinecone) with domain-aware chunking preserving LaTeX document structure for accurate retrieval; prompt engineering eliminates hallucinated commands, serving active daily users.
+
+
+==========================================================
+PROJECT: ROOTCAUSE AI — MULTI-AGENT INCIDENT DIAGNOSIS SYSTEM
+==========================================================
+
+1.  LangGraph multi-agent system diagnosing production incidents via tool-use chains; routes alerts to specialized sub-agents, synthesizes root cause reports, cutting MTTR 65%.
+2.  LangGraph multi-agent system with prompt templates and tool-use chains; routes inputs to specialized sub-agents and synthesizes structured output briefs with intermediate state passing.
+3.  LangGraph multi-agent system with prompt-engineered tool-use chains; classifies intent, routes to specialized sub-agents, and synthesizes structured reports to automate complex diagnostic workflows.
+4.  LangGraph multi-agent system diagnosing production incidents via tool-use chains; routes alerts to specialized sub-agents and synthesizes root cause reports, reducing mean time to resolution.
+5.  LangGraph multi-agent system chaining tool-use across specialized sub-agents for incident diagnosis; entity-locked context across conversation turns synthesizes structured, actionable research briefs.
+6.  LangGraph multi-agent system with PyTorch-backed scoring models and tool-use chains; routes inputs to specialized sub-agents and synthesizes structured, actionable output reports.
+7.  LangGraph multi-agent system triaging and diagnosing distributed system incidents; routes alerts to specialized sub-agents, performs automated root cause analysis, and synthesizes structured resolution briefs.
+8.  LangGraph multi-agent system triaging cloud infrastructure incidents; routes alerts to specialized sub-agents, performs automated root cause analysis, and synthesizes structured resolution briefs.
+9.  LangGraph multi-agent system with prompt libraries, tool-use chains, and guardrails; routes inputs to specialized sub-agents, manages distributed state, and synthesizes structured output briefs.
+10. LangGraph multi-agent system for automated incident triage and root cause analysis; routes alerts to specialized sub-agents, performs structured investigation, and synthesizes actionable resolution briefs.
+11. LangGraph multi-agent system triaging distributed backend incidents; routes alerts to specialized sub-agents, performs automated root cause analysis, and synthesizes structured resolution briefs.
+
+
+==========================================================
+SKILLS — ALL UNIQUE ROWS (by category)
+==========================================================
+
+--- LANGUAGES ---
+- Python, TypeScript, JavaScript, SQL
+- Java, Python, TypeScript, JavaScript, SQL
+- Java, Python, TypeScript, SQL
+- Java, TypeScript, JavaScript, Python, SQL
+- TypeScript, JavaScript, Python, SQL
+- JavaScript, TypeScript, Python, SQL
+- Java, JavaScript, TypeScript, SQL, PL/SQL
+- Python, C++, SQL
+- Java, Python, SQL
+
+--- AI / AGENTS / LLM ---
+- LangChain, LangGraph, OpenAI Agents SDK, Anthropic/Claude, RAG, Pinecone, vLLM, FastAPI
+- LangChain, LangGraph, OpenAI Agents SDK, Anthropic/Claude, RAG, Pinecone, FAISS, vLLM, MCP
+- LangChain, LangGraph, LlamaIndex, OpenAI Agents SDK, Anthropic/Claude, Gemini, DSPy, MCP
+- LangChain, LangGraph, OpenAI Agents SDK, RAG, Pinecone, FAISS, vLLM, Hugging Face, FastAPI
+- vLLM, LangChain, LangGraph, OpenAI Agents SDK, Pinecone, FAISS, RAG, Hugging Face
+- RAG, Pinecone, FAISS, LangChain, LangGraph, OpenAI Agents SDK, vLLM, Hugging Face, FastAPI
+- Agentic AI: LangChain, LangGraph, OpenAI Agents SDK, Anthropic/Claude, RAG, Pinecone, FAISS, vLLM, MCP
+- Prompt Engineering, ChatGPT, Claude, Gemini, Copilot, LangChain, LangGraph, OpenAI Agents SDK, RAG, MCP
+
+--- AI/ML (RESEARCH / DEEP LEARNING) ---
+- PyTorch, TensorFlow, scikit-learn, LangChain, LangGraph, RAG, vLLM, Hugging Face
+- PyTorch, TensorFlow, scikit-learn, LangChain, LangGraph, Agentic AI, RAG, vLLM, Hugging Face
+- PyTorch, TensorFlow, scikit-learn, LangChain, LangGraph, RAG, Pinecone, FAISS, Hugging Face
+- PyTorch, scikit-learn, vLLM, LangChain, LangGraph, RAG, Pinecone, FAISS, Hugging Face
+- PyTorch, vLLM, TensorFlow, Hugging Face, OpenAI Agents SDK, Pinecone, FAISS, JAX
+- C3.AI, PyTorch, TensorFlow, scikit-learn, LangChain, LangGraph, RAG, vLLM, Hugging Face, FastAPI
+
+--- MLOPS & CLOUD ---
+- AWS (Lambda, S3, EC2), GCP (Cloud Run), Docker, Kubernetes, GitHub Actions, CI/CD
+- AWS (SageMaker, Lambda, EC2), GCP (Cloud Run), Docker, Kubernetes, Terraform, GitHub Actions
+- AWS (Lambda, S3, DynamoDB, API Gateway, SageMaker, EC2, Step Functions), Docker, Kubernetes, Terraform, GitHub Actions, GCP (Cloud Run, Vertex AI)
+- AWS (EC2, S3, RDS, Lambda, ECS, EKS, SQS), GCP (Cloud Run), Docker, Kubernetes, Terraform
+- AWS (Lambda, S3, EC2), Azure ML, Docker, GitHub Actions, CI/CD
+- Jenkins, AWS (SageMaker, Lambda, EC2), GCP (Cloud Run), Docker, GitHub Actions, CI/CD
+- Docker, GitHub Actions, AWS (Lambda, S3, EC2), GCP (Cloud Run), Kubernetes, CI/CD
+- LangChain, LangGraph, OpenAI Agents SDK, RAG, Docker, GitHub Actions, AWS, GCP (Cloud Run)
+
+--- BACKEND & INFRA ---
+- Spring Boot, Spring MVC, REST APIs, Microservices, JUnit, Mockito, OAuth
+- Spring Boot, Microservices, REST APIs, Docker, Kubernetes, Jenkins, GitHub Actions
+- Node.js, NestJS, React, Next.js, FastAPI, REST APIs, SSE, PostgreSQL, Redis
+- React, Node.js, FastAPI, REST APIs, PostgreSQL, Redis, Distributed Messaging (SQS, Kafka)
+- Node.js, NestJS, Next.js, REST APIs, PostgreSQL, Redis, ORM (TypeORM, Prisma)
+- Distributed Systems, Microservices, REST APIs, PostgreSQL, Redis, NoSQL, Distributed Messaging (SQS, Kafka)
+- FastAPI, Flask, LangChain, LangGraph, Node.js
+- FastAPI, Flask, Docker, Kubernetes, Terraform, GitHub Actions, REST APIs
+
+--- DATABASES & DATA ---
+- PostgreSQL, Redis, NoSQL, Distributed Messaging (SQS, Kafka)
+- Elasticsearch, PostgreSQL, Redis, NoSQL, Knowledge Graph, Distributed Messaging (SQS, Kafka)
+- DynamoDB, PostgreSQL, MongoDB, Redis, Redshift
+- BigQuery, Cloud Run, Cloud Storage, Pub/Sub, Airflow, ETL Pipelines, PostgreSQL, Redis
+- Apache Airflow, Snowflake, BigQuery, PostgreSQL, ETL, REST APIs, GraphQL, Microservices
+- Apache Airflow, BigQuery, PostgreSQL, ETL Pipelines, CloudSQL
+
+--- FRONTEND ---
+- React, HTML5, CSS, TypeScript
+- React.js, Node.js, FastAPI, REST APIs, Microservices, PostgreSQL, Redis
+- React, Node.js, FastAPI, REST APIs, PostgreSQL, Redis, CSS
+
+--- EVAL & GOVERNANCE ---
+- LLM Evaluation, Hallucination Detection, Regression Tracking, Model Governance
+- Responsible AI, Generative AI, Agentic AI, Multi-modal Learning
+- Custom eval pipelines, SSE streaming, FastAPI, Docker, AWS (Lambda, S3, EC2), GCP (Cloud Run)
+
+--- OTHER SPECIALIZED ---
+- SOLID Principles, OAuth, RBAC (Role-Based Access Control)
+- Raft Consensus, Linearizable Reads, Log Compaction, VPC Control Plane Simulation
+- Data Structures and Algorithms, Operating Systems, Database Systems, Computer Networks
+
+
+==========================================================
+CERTIFICATIONS
+==========================================================
+
+- GCP Professional MLOps Engineer
+- AWS Certified Developer Associate (Dec 2024)
+
+
+==========================================================
+EDUCATION
+==========================================================
+
+- University of Texas at Arlington | M.S. Computer Science, GPA 4.0/4.0 | Aug 2023 – May 2025
+- MCKV Institute of Engineering | B.Tech Computer Science | Aug 2016 – Jul 2020
